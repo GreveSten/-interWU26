@@ -3,10 +3,11 @@ body {
     padding: 0;
     display: grid;
     min-height: 100vh;
-    width: 100%;
+    width: 100vw;
     background-color: rgb(143, 110, 113);
     grid-template-rows:
-        45%
+        50vh
+        10vh
         1000px
         auto
         auto
@@ -14,6 +15,7 @@ body {
         ;
     grid-template-areas:
     'he'
+    'nav'
     'ct1'
     'ct3'
     'ct2'
@@ -22,19 +24,19 @@ body {
 }
 
 nav {
-    position: sticky;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
-    background-color: rgba(220, 54, 65, 1);
+    grid-area: nav;
+    width: 100vw;
+    background-color: rgb(102, 2, 64);
     display: flex;
     justify-content: space-around;
     align-items: center;
     flex-wrap: nowrap;
+    z-index: 100;
 }
 
 header {
+    grid-area: he;
+    width: 100vw;
     grid-area: he;
     background: rgb(12, 3, 3);
     display: flex;
@@ -45,9 +47,11 @@ header {
 
 .content1 {
     grid-area: ct1;
-    background-color: rgba(220, 54, 65, 1);
+    background-color: rgb(137, 8, 25);
+    width: 100vw;
 }
+
 .storbild {
-    height: auto%;
-    max-width: 100%;
+    height: auto;
+    width: 100vw;
 }
