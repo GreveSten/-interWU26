@@ -1,10 +1,20 @@
+@font-face{
+    font-family: vintagefont;
+    src:url(/MilkyVintage-Regular.ttf)
+}
+*{
+    margin: 0px;
+}
 body {
     margin: 0;
     padding: 0;
-    display: grid;
     min-height: 100vh;
-    width: 100vw;
-    background-color: rgb(143, 110, 113);
+    max-width: 100vw;
+}
+
+.forsta {
+    max-width: 100vw;
+    display: grid;
     grid-template-rows:
         50vh
         10vh
@@ -14,44 +24,91 @@ body {
         auto
         ;
     grid-template-areas:
-    'he'
-    'nav'
-    'ct1'
-    'ct3'
-    'ct2'
-    'ft'
+    'he he he'
+    'nav nav nav'
+    'ct1 ct1 ct1'
+    'ct3 ct3 ct3'
+    'ct2 ct2 ct2'
+    'ft ft ft'
     ;
 }
 
 nav {
     grid-area: nav;
-    width: 100vw;
-    background-color: rgb(102, 2, 64);
+    background-color: rgb(115, 4, 56);
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     z-index: 100;
+}
+
+.navul {
+    list-style-type: none;
+    display: flex;
+    background-color:rgb(115, 4, 56);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    justify-content: space-evenly;
+}
+
+.nava {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px;
+    padding-left: 85px;
+    padding-right: 70px;
+    display: block;
+    text-align: center  ;
+    font-size: 30px;
+    font-family: vintagefont;
+}
+
+.nava:hover {
+    background-color: rgb(126, 10, 76);
+}
+
+.navli {
+    float: left;
 }
 
 header {
     grid-area: he;
-    width: 100vw;
-    grid-area: he;
+    width: 100vw;   
     background: rgb(12, 3, 3);
     display: flex;
-    justify-content: center;
+    justify-content: center;    
     align-items: center;
-    flex-wrap: nowrap;
+    flex-direction: column;    
+    background-image: url(/img/PIZZAMANNEN.jpg);
+    background-size: contain;
+    background-position: center;
 }
 
 .content1 {
     grid-area: ct1;
-    background-color: rgb(137, 8, 25);
+    background-color: rgb(170, 20, 30);
     width: 100vw;
 }
 
 .storbild {
     height: auto;
     width: 100vw;
+}
+
+.stortext {
+    font-family: vintagefont;
+    color: rgb(159, 12, 22);
+    font-size: 15vw;
+    z-index: 100;
+    text-shadow: rgb(0, 0, 0) 0px 0px 10px;
+}
+
+.litentext {
+    z-index: 101;
+    font-family: vintagefont;
+    color: rgb(159, 12, 22);
+    font-size: 5vw;
+    text-shadow: rgb(6, 2, 2) 0px 0px 10px;
 }
